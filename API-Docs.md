@@ -1,46 +1,13 @@
-# Type別要素
-## IssueComment, Issues
+# 基本要素
 
 - actor
 - created_at
 - id
-- org
+- org ... organization情報なのでnullable
 - payload
-- public
+- public ... boolだが1 or 0
 - repo
-- type
-
-## PushEvent
-
-- actor
-- created_at
-- id
-- org
-- payload
-- public
-- repo
-- type
-
-## WatchEvent == star？
-
-- actor
-- created_at
-- id
-- org
-- payload
-- public
-- repo
-- type
-
-## CreateEvent
-
-- actor
-- created_at
-- id
-- payload
-- public
-- repo
-- type
+- type ... IssueCommented, Issues, Push, Watch, Createを確認。それぞれでpayloadの内容が違う
 
 # 要素内要素一覧
 ## actor ... Eventを起こした人
