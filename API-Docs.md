@@ -1,5 +1,5 @@
 # Type別要素
-## IssueComment
+## IssueComment, Issues
 
 - actor
 - created_at
@@ -21,7 +21,18 @@
 - repo
 - type
 
-## WatchEvent == star
+## WatchEvent == star？
+
+- actor
+- created_at
+- id
+- org
+- payload
+- public
+- repo
+- type
+
+## CreateEvent
 
 - actor
 - created_at
@@ -30,8 +41,6 @@
 - public
 - repo
 - type
-
-
 
 # 要素内要素一覧
 ## actor ... Eventを起こした人
@@ -53,7 +62,7 @@
 
 ## payload(issue)
 
-- action = created
+- action = created, opened
 - comment
   - author_association
   - body
@@ -105,6 +114,14 @@
 ## payload(watch)
 
 - action ... started
+
+## payload(create)
+
+- description
+- master_branch
+- pusher_type
+- ref
+- ref_type
 
 ## commit
 
